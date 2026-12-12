@@ -7,6 +7,10 @@ Creato da Alemalas con l'aiuto di Claude
 - ### 0.3.0 (06 Nov 2026)
     #### Aggiunto k!anchovy
     - Il bot ritorna un edit di Anchovy (Girls Und Panzer) preso da Twitter. Può essere usato per quottare altri utenti
+    - Aggiunte nuove gigafly edit
+    
+    ### Aggiunto il controllo gufi alle 01
+    - Adesso ogni giorno alle 01.00 se sono presenti dei membri, li richiamerà in chat #Orazius ordinando loro di andare a dormire
 
     #### Aggiunto k!gigafly
     - Il bot ritorna un edit del Gigachad con le mosche (Gigafly) preso da Twitter. Può essere usato per quottare altri utenti

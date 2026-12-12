@@ -15,7 +15,7 @@ const client = new Client({
 
 client.once('ready', () => {
     console.log(`Loggato come ${client.user.tag}`);
-    console.log('Versione 0.2.1')
+    console.log('Versione 0.3.0')
 });
 
 client.on('messageCreate', async msg => {
@@ -100,7 +100,18 @@ cron.schedule('30 06 * * *', () => {
     if (presenti.length > 0) {
         const canaleTesto = process.env.ORAZIUS_ID;
         const menzioni = presenti.map(p => `<@${p}>`).join(' ');
-        canaleTesto.send(`${menzioni} sono le **06:30** del morgen! Ist tempo di andaren a nanna!`);
+        canaleTesto.send(`${menzioni} sono le **06:30** del morgen! Ancoren sveglin? Ist tempo di andaren a nanna!`);
+    }
+})
+
+cron.schedule('00 01 * * *', () => {
+    const canaleVocale = client.channels.cache.get(process.env.BIG_LEAGUES_ID);
+    const presenti = canaleVocale.members.map(m => m.id);
+
+    if (presenti.length > 0) {
+        const canaleTesto = process.env.ORAZIUS_ID;
+        const menzioni = presenti.map(p => `<@${p}>`).join(' ');
+        canaleTesto.send(`${menzioni} È l'**01:00** del morgen! Ist tempo di andaren a nanna!`);
     }
 })
 
@@ -128,7 +139,10 @@ const anchovy = [
     "https://fxtwitter.com/infobrator/status/2115224152504438928",
     "https://fxtwitter.com/gatolopang/status/2114029299988918637",
     "https://fxtwitter.com/gatolopang/status/2117337591578308900",
-    "https://fxtwitter.com/Alisa_KujouLARP/status/2094451511266770988"
+    "https://fxtwitter.com/Alisa_KujouLARP/status/2094451511266770988",
+    "https://fxtwitter.com/gatolopang/status/2106826341090005126",
+    "https://fxtwitter.com/gatolopang/status/2101765549076468015",
+    "https://fxtwitter.com/kauaalsf/status/2130776560269431160"
 ]
 
 const gigafly = [
@@ -140,7 +154,8 @@ const gigafly = [
     "https://fxtwitter.com/shitlibtribal/status/2101161514501632322",
     "https://fxtwitter.com/CavesCliffs/status/2100617893956227074",
     "https://fxtwitter.com/flower155221/status/2086902301340364913",
-    "https://fxtwitter.com/sigmahamster2/status/2101707757455880543"
+    "https://fxtwitter.com/sigmahamster2/status/2101707757455880543",
+    "https://fxtwitter.com/Cyber_Slayer__/status/2128381171855941680"
 ]
 
 function twitterVideo(video) {
